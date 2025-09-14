@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "839384524078",
+    "project_id": "expresscar-324c8",
+    "storage_bucket": "expresscar-324c8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:839384524078:android:2bc08fe8d760d4980406bf",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "839384524078-3ngsg53g0fmtlbuqv3v1j8cb297br9pr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9X3jHoHYk3FlWHUfY-2PEwglbBFmUJeY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "839384524078-3ngsg53g0fmtlbuqv3v1j8cb297br9pr.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
